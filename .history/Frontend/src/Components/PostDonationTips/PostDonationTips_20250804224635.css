@@ -1,0 +1,154 @@
+.recovery-guide {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #2d3748;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.guide-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.guide-header h1 {
+  font-size: 2.2rem;
+  background: linear-gradient(90deg, #c53030, #e53e3e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+.guide-header p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-top: 0.5rem;
+}
+
+/* Phase Tabs */
+.phase-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.phase-tabs .tab {
+  background-color: #fff;
+  border: 2px solid #c53030;
+  color: #c53030;
+  font-weight: 600;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.phase-tabs .tab:hover {
+  background-color: #fff5f5;
+}
+
+.phase-tabs .tab.active {
+  background-color: #c53030;
+  color: white;
+}
+
+/* Tips Grid */
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.tip-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-left: 4px solid #e2e8f0;
+}
+
+.tip-card:hover {
+  transform: translateY(-3px);
+  border-left-color: #c53030;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.tip-icon-container {
+  width: 50px;
+  height: 50px;
+  background: #fff5f5;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.tip-icon-container .icon {
+  font-size: 1.4rem;
+  color: #c53030;
+}
+
+.tip-content h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #2d3748;
+}
+
+.tip-content p {
+  margin: 0.5rem 0 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Impact Message */
+.impact-message {
+  text-align: center;
+  margin-top: 3rem;
+  background: linear-gradient(135deg, #c53030, #e53e3e);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.impact-message h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.impact-message p {
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .phase-tabs {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .guide-header p {
+    font-size: 1rem;
+  }
+}

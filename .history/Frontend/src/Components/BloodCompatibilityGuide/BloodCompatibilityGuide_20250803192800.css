@@ -1,0 +1,160 @@
+.compatibility-guide {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.guide-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #d32f2f;
+  margin-bottom: 2rem;
+  font-size: 1.75rem;
+}
+
+.blood-icon {
+  font-size: 1.5em;
+}
+
+.blood-type-selector {
+  margin-bottom: 2rem;
+}
+
+.blood-type-selector p {
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.blood-type-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.blood-type-btn {
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background: #fff;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.blood-type-btn:hover {
+  border-color: #d32f2f;
+  color: #d32f2f;
+}
+
+.blood-type-btn.active {
+  background-color: #d32f2f;
+  color: white;
+  border-color: #d32f2f;
+}
+
+.compatibility-results {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.compatibility-card {
+  flex: 1;
+  padding: 1.5rem;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.compatibility-card h3 {
+  margin-top: 0;
+  color: #d32f2f;
+  font-size: 1.25rem;
+}
+
+.compatibility-card.donate {
+  border-top: 4px solid #4caf50;
+}
+
+.compatibility-card.receive {
+  border-top: 4px solid #2196f3;
+}
+
+.blood-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.blood-type-tag {
+  padding: 0.5rem 1rem;
+  background: #fff;
+  border-radius: 20px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.compatibility-arrow {
+  font-size: 1.5rem;
+  color: #666;
+}
+
+.compatibility-description {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #fff;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.compatibility-description svg {
+  color: #d32f2f;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.compatibility-info {
+  background: #f0f7ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #2196f3;
+}
+
+.compatibility-info h3 {
+  margin-top: 0;
+  color: #1976d2;
+}
+
+.compatibility-info p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .blood-type-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .compatibility-results {
+    flex-direction: column;
+  }
+  
+  .compatibility-arrow {
+    transform: rotate(90deg);
+    margin: 1rem 0;
+  }
+}

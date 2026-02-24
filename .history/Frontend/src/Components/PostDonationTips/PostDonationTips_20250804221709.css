@@ -1,0 +1,250 @@
+.post-donation-tips-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Poppins', sans-serif;
+  color: #2d3436;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4f0f8 100%);
+  min-height: 100vh;
+}
+
+.tips-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.tips-header h1 {
+  font-size: 2.5rem;
+  color: #e74c3c;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.tips-header p {
+  font-size: 1.1rem;
+  color: #636e72;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.completion-badge {
+  background: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+  color: #2d3436;
+}
+
+.share-button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.share-button:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+
+.timeline-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.tab {
+  padding: 1rem 2rem;
+  border: none;
+  background: white;
+  color: #636e72;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.tab:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tab.active {
+  background: #e74c3c;
+  color: white;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.tip-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.tip-card.completed {
+  border-color: #2ecc71;
+  background: rgba(46, 204, 113, 0.05);
+}
+
+.tip-card.completed .check-circle {
+  color: #2ecc71;
+}
+
+.tip-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #e74c3c;
+}
+
+.hydration-meter {
+  width: 100%;
+  background: #ecf0f1;
+  border-radius: 10px;
+  height: 20px;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.hydration-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3498db, #2ecc71);
+  transition: width 0.5s ease;
+}
+
+.hydration-meter span {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 0.7rem;
+  color: white;
+  text-shadow: 0 0 2px rgba(0,0,0,0.5);
+  line-height: 20px;
+}
+
+.tip-content h3 {
+  margin: 0 0 0.5rem;
+  color: #2d3436;
+  font-size: 1.2rem;
+}
+
+.tip-content p {
+  margin: 0;
+  color: #636e72;
+  line-height: 1.5;
+}
+
+.check-circle {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.tip-card.completed .check-circle {
+  opacity: 1;
+}
+
+.motivation-section {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  margin-top: 2rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.motivation-section h3 {
+  color: #e74c3c;
+  margin-bottom: 1rem;
+}
+
+.motivation-section p {
+  color: #636e72;
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+.lives-saved-counter {
+  background: rgba(231, 76, 60, 0.1);
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.lives-saved-counter span {
+  display: block;
+  color: #636e72;
+  margin-bottom: 0.5rem;
+}
+
+.counter {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #e74c3c;
+  line-height: 1;
+}
+
+/* Animations */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.tip-card.completed {
+  animation: pulse 0.5s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .timeline-tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .tab {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+}

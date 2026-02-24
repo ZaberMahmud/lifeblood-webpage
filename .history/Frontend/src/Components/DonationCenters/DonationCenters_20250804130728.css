@@ -1,0 +1,79 @@
+.donation-centers-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.donation-centers-container h1 {
+  text-align: center;
+  color: #e51c23;
+  margin-bottom: 30px;
+}
+
+.map-container {
+  height: 500px;
+  width: 100%;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+.popup-content {
+  min-width: 200px;
+}
+
+.popup-content h3 {
+  color: #e51c23;
+  margin-bottom: 8px;
+}
+
+.popup-content p {
+  margin: 5px 0;
+}
+
+.centers-list {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.centers-list h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.centers-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.centers-list li {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.centers-list li h3 {
+  color: #e51c23;
+  margin-top: 0;
+}
+
+.centers-list li p {
+  margin: 5px 0;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .map-container {
+    height: 350px;
+  }
+}

@@ -1,0 +1,109 @@
+/* Navbar Styling */
+.blood-navbar.improved-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #b30000, #ff4d4d);
+  padding: 12px 24px;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.blood-navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  gap: 8px;
+}
+
+.blood-navbar .blood-icon {
+  font-size: 1.6rem;
+  color: #fff;
+}
+
+.blood-navbar .navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.blood-navbar .navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.blood-navbar .navbar-links a:hover {
+  color: #ffe6e6;
+  transform: translateY(-2px);
+}
+
+.blood-navbar .user-menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  cursor: pointer;
+  position: relative;
+  font-weight: 600;
+}
+
+.blood-navbar .user-icon {
+  font-size: 1.2rem;
+}
+
+.blood-navbar .dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 110%;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  animation: fadeIn 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+}
+
+.blood-navbar .dropdown-menu a,
+.blood-navbar .dropdown-menu button {
+  padding: 10px 16px;
+  text-align: left;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #333;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.blood-navbar .dropdown-menu a:hover,
+.blood-navbar .dropdown-menu button:hover {
+  background: #f8f8f8;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Navbar */
+@media (max-width: 900px) {
+  .blood-navbar .navbar-links {
+    display: none; /* Hide for mobile, you can replace with hamburger if needed */
+  }
+}

@@ -1,0 +1,242 @@
+.recovery-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #2d3748;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  color: #e53e3e;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.dashboard-header p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.phase-selector {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.phase-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  background-color: white;
+  color: #4a5568;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.phase-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.phase-btn.active {
+  background-color: #e53e3e;
+  color: white;
+}
+
+.phase-btn svg {
+  font-size: 1.1rem;
+}
+
+.hydration-tracker {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tracker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.tracker-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #2d3748;
+}
+
+.tracker-header span {
+  font-weight: 700;
+  color: #3182ce;
+}
+
+.tracker-bar {
+  height: 12px;
+  background: #edf2f7;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.tracker-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #63b3ed, #3182ce);
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+.tracker-tip {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #718096;
+  font-style: italic;
+}
+
+.recovery-tips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  border-left: 4px solid transparent;
+}
+
+.tip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-left-color: #e53e3e;
+}
+
+.tip-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+  padding: 0.5rem;
+  border-radius: 50%;
+}
+
+.tip-icon.water {
+  color: #3182ce;
+  background-color: #ebf8ff;
+}
+
+.tip-icon.pulse {
+  color: #e53e3e;
+  background-color: #fff5f5;
+}
+
+.tip-icon.bandage {
+  color: #38a169;
+  background-color: #f0fff4;
+}
+
+.tip-icon.food {
+  color: #dd6b20;
+  background-color: #fffaf0;
+}
+
+.tip-icon.alcohol {
+  color: #805ad5;
+  background-color: #faf5ff;
+}
+
+.tip-icon.heart {
+  color: #d53f8c;
+  background-color: #fff5f7;
+}
+
+.tip-icon.drop {
+  color: #3182ce;
+  background-color: #ebf8ff;
+}
+
+.tip-icon.energy {
+  color: #38a169;
+  background-color: #f0fff4;
+}
+
+.tip-icon.calendar {
+  color: #dd6b20;
+  background-color: #fffaf0;
+}
+
+.tip-content h3 {
+  margin: 0 0 0.5rem;
+  color: #2d3748;
+  font-size: 1.2rem;
+}
+
+.tip-content p {
+  margin: 0;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+.motivational-banner {
+  background: linear-gradient(135deg, #e53e3e, #dd6b20);
+  color: white;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.banner-content h3 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+.banner-content p {
+  margin: 0;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .phase-selector {
+    flex-direction: column;
+  }
+  
+  .phase-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .recovery-tips {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-header h1 {
+    font-size: 2rem;
+  }
+}
